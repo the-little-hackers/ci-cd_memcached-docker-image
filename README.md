@@ -54,10 +54,6 @@ docker push ghcr.io/the-little-hackers/memcached:$MEMCACHED_VERSION
 docker push ghcr.io/the-little-hackers/memcached:latest
 ```
 
-> [!NOTE]
-> GitHub Container Registry creates a new package as private.  After the
-> first push, change its visibility to public in the package settings.
-
 ## License
 
 This project is released under the [MIT license](LICENSE.md).
